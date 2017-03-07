@@ -5,7 +5,7 @@ tags:
 
 > This article is about heaviliy modifying items which is done with a bit of JavaScript to modify the editor. It is not about trivial changes such as changing the color of items or the font.
  
-[Code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/per-item-recipes).
+[Code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/interaction%20modifications)
 
 ## Code block modifications
 
