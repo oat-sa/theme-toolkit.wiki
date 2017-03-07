@@ -5,7 +5,7 @@ tags:
 
 > The font recipes can be used on either the items or the platform. The web fonts are usually generated at [Font Squirrel](http://www.fontsquirrel.com). The directory *assets* contains the original fonts along with the license and the generator settings used on Font Squirrel.
 
-[Code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/per-item-recipes).
+[Code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/custom%20fonts).
 
 The font families are combined so you require only one CSS declaration 
 
