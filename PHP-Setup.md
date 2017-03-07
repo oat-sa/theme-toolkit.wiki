@@ -53,7 +53,7 @@ This part concerns items only. The `ItemThemeInstaller` class comes with a numbe
 
 Item themes are usually stored in `/__myExtensionId__/views/css/themes/items/name-of-the-theme`. For the usage of this class it's assumed that you are using this very setup. For all other setups please use `oat\tao\model\ThemeRegistry` directly.
 
-Let's say you start with a regular setup and 'tao' as the default theme. You want to remove *tao*
+Let's say you start with a regular setup and *tao* as the default theme. You want to remove *tao*
 and install two of your own themes. The registry should eventually look about like this:
  
 ```php
@@ -90,7 +90,7 @@ Now you need to set a default theme, again there will be no prefix duplication
 	$itemThemeInstaller->setDefault('default');
 ```
 
-Eventually you may want to remove the 'tao' theme. Note that `ItemThemeInstaller::remove()` also accepts an array of ids as argument.
+Eventually you may want to remove the *tao* theme. Note that `ItemThemeInstaller::remove()` also accepts an array of ids as argument.
 
 ```php
 	$itemThemeInstaller->remove('tao');
@@ -107,13 +107,13 @@ What, if the label - the name under which the theme appears in the preview or du
 	$itemThemeInstaller->update($themes);
 ```
 
-Finally you can also restore the defaults. This affects the current item extension only, themes from other extensions stay registered. 'tao' however will be re-installed and set as default.
+Finally you can also restore the defaults. This affects the current item extension only, themes from other extensions stay registered. *tao* however will be re-installed and set as default.
 
 ```php
 	$itemThemeInstaller->reset();
 ```
  
-During development you often have situations where you want to run the installer/updater multiple times. You can do this for all methods without risking errors.
+During development you often have situations where you want to run the installer or updater multiple times. You can do this for all methods without risking errors.
  
 ## Finalize setup
 If this is an update rather than a new installation run `php tao/scripts/taoUpdate.php` to register your themes.
