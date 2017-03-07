@@ -14,7 +14,7 @@ Download the toolkit and place the `scss` code in the `view` directory of your e
 			* `inc` include files
 		* `theme-template` boilerplate code	
 
-In the `install/php` section of your extension register the `SetItemThemes` and/or the `SetPlatformTheme` classes, depending on which part of the styles you wish to modify. 
+In the `install/php` section of your extension manifest register the `SetItemThemes` and/or the `SetPlatformTheme` classes, depending on which part of the styles you wish to modify. 
 
 ```php
 	\oat\<my-extension>\scripts\install\SetItemThemes::class,
