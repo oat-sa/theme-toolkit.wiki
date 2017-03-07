@@ -39,3 +39,5 @@ Copy the two class templates from the directory `code` to `/<my-extension>/insta
 ```
 
 Refer to `taoQtiItem/model/themes/ItemThemeInstaller.php` in your TAO installation for a more detailed set of code examples.
+
+If this is an update rather than a new installation run `php tao/scripts/taoUpdate.php` to register your themes.
