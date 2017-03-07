@@ -14,7 +14,7 @@ This part concerns *interactions* as well as *rubric blocks* or any other conten
 If you don't require scopes you can from here proceed to the [recipes](#available-recipes) immediately.
 
 ### Using scopes
-To make scopes available some programming steps are required. The directory `tao-extension-features/per-item-styles` contains all applicable files. Make sure to replace `__customerExtension__` everywhere by the actual name of your extension. 
+To make scopes available some programming steps are required. The directory `tao-extension-features/per-item-styles` contains all applicable files. Make sure to replace `__myExtensionId__` everywhere by the actual name of your extension. 
 
 ### Configuration
 
