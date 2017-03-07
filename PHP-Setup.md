@@ -3,7 +3,7 @@ tags:
     - "Theme Toolkit: Setup"
 -->
 
-> The PHP side of the Theme Toolkit setup
+> The PHP side of the Theme Toolkit setup, [code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/extension%20code%20snippets)
 
 ## Basics
 
@@ -11,7 +11,7 @@ To use your own style sheets you will need a TAO extension. [This article](https
 
 Download the toolkit and place the `scss` code in the `view` directory of your extension. Your file structure should now look like this:
 
-* views/scss/themes
+* `views/scss/themes`
 	* `_common` - code shared by item- and platform	themes
 	* `items` - everything for item themes
 		* `_common` code shared by all item themes
