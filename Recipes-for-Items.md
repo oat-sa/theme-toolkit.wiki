@@ -1,4 +1,4 @@
-<--
+<!--
 tags:
     - "Theme Toolkit: Item style"
 -->
