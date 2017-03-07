@@ -30,7 +30,7 @@ In the `install/php` section of your extension manifest register the `SetItemThe
 	\oat\__myExtensionId__\scripts\install\SetPlatformTheme::class, 
 ``` 
 
-Copy the two class templates from the directory `code` to `/__myExtensionId__/install` and configure them. If TAO is already installed you will need to increase the version of `manifest.php` and register the new styles in '/scripts/update/Updater.php'. Provided you don't unregister or rename any theme the code for the updater is as follows:
+Copy the two class templates from the directory `code` to `/__myExtensionId__/install` and configure them. If TAO is already installed you will need to increase the version of `manifest.php` and register the new styles in `/scripts/update/Updater.php`. Provided you don't unregister or rename any theme the code for the updater is as follows:
 
 ```php
 	if ($this->isVersion('x.x.x')) {
@@ -51,10 +51,10 @@ Copy the two class templates from the directory `code` to `/__myExtensionId__/in
 
 This part concerns items only. The `ItemThemeInstaller` class comes with a number of functions to handle item themes.
 
-Item themes are usually stored in `/__myExtensionId__/views/css/themes/items/name-of-the-theme`. For the usage of this class it's assumed that you are using this very setup. For all other setups please use ThemeRegistry directly.
+Item themes are usually stored in `/__myExtensionId__/views/css/themes/items/name-of-the-theme`. For the usage of this class it's assumed that you are using this very setup. For all other setups please use `oat\tao\model\ThemeRegistry` directly.
 
-Let's say you start with a regular setup and 'tao' as the default theme. You want to remove 'tao'
-and install two of your own themes. The registry should eventually look like this.
+Let's say you start with a regular setup and 'tao' as the default theme. You want to remove *tao*
+and install two of your own themes. The registry should eventually look about like this:
  
 ```php
 	'available' => [
@@ -72,7 +72,7 @@ and install two of your own themes. The registry should eventually look like thi
 	 'default' => 'taoFooOther' // note the prefix
 ```
  
-The code for installs and updates is - apart from the themes - identical. All theme ids will be prefixed with your extension id to avoid collisions. If you add the extension prefix yourself it won't be doubled. The 'tao' theme is never prefixed.
+The code for installs and updates is - apart from the themes - identical. All theme ids will be prefixed with your extension id to avoid collisions. If you add the extension prefix yourself it won't be doubled. The *tao* theme is never prefixed.
  
 ```php
 	$themes = [
