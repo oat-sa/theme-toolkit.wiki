@@ -1,3 +1,8 @@
+<--
+tags:
+    - "Theme Toolkit: Setup"
+-->
+
 To use your own style sheets you will need a TAO extension. [This article](https://hub.taocloud.org/articles/tag/how-to-make-a-new-extension-3-0-v2) explains how to create one - or if you have one for other reasons, you can use that one too. 
 
 Download the toolkit and place the `scss` code in the `view` directory of your extension. Your file structure should now look like this:

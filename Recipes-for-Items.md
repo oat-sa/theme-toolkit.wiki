@@ -1,3 +1,8 @@
+<--
+tags:
+    - "Theme Toolkit: Item style"
+-->
+
 > A collection of re-usable code snippets grouped into several sections. Most of them have been created for real projects and they may feature colors, borders and such that are not applicable for your current project - copy and paste probably won't be good enough. If you are writing new code that could be interesting for this collection feel free to copy it in here. Consider to add screen shots where appropriate but make sure they don't exceed 900px in width.
  
 [Code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/per-item-recipes).
@@ -64,7 +69,7 @@ Hides the message boxes that are available above all block interactions. You can
 Text entry interactions usually have a style attribute that indicates the length of the expected text (http://tinyurl.com/expectedLength), this recipe will apply a fixed size instead.
 
 ##### Text entry fixed size
-![Example](img/text-entry-fixed-size.png)
+![Example](resources/text-entry-fixed-size.png)
 
 *Example in `_text-entry.scss`*
 
@@ -72,7 +77,7 @@ Text entry interactions usually have a style attribute that indicates the length
 Choice interactions can have bullets or enumeration of all types available for `<ol>` or `<ul>`. With the regular stylesheet the order from left to right is checkbox/radio button, then enumeration, then label. This recipe moves the enumeration to the left of the checkbox.
 
 ##### Example
-![Move bullets to the left side of a checkbox](img/bullet-positions-on-choices.png)
+![Move bullets to the left side of a checkbox](resources/bullet-positions-on-choices.png)
 
 *Example in `_choice.scss`*
 
@@ -80,10 +85,10 @@ Choice interactions can have bullets or enumeration of all types available for `
 In this one multiple horizontal choice interactions are displayed similarly to a match interaction. The order of each row is prompt, then checkbox/radio button one, then checkbox/radio button two etc. The checkbox/radio button labels must be the same on each row and will be used as table headings.
 
 ##### Two choices
-![Two choices](img/2-choices-as-table.png)
+![Two choices](resources/2-choices-as-table.png)
 
 ##### Three choices
-![Three choices](img/3-choices-as-table.png)
+![Three choices](resources/3-choices-as-table.png)
 
 *Example in `_choice.scss`*
 

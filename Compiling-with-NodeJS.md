@@ -1,3 +1,8 @@
+<--
+tags:
+    - "Theme Toolkit: Setup"
+-->
+
 Themes are compiled with `node.js` so make sure it is installed on your sytem. 
 
 From the project root, run `npm install`.
@@ -9,13 +14,13 @@ Create a copy of profiles.json.dist and rename it profiles.json. Customise the c
 ### Compile
 
 ```sh
-grunt compile -p=profileId
+	grunt compile -p=profileId
 ```
 
 ### Auto-compile
 
 ```sh
-grunt dev -p=profileId
+	grunt dev -p=profileId
 ```
 
 ### Options for the tasks

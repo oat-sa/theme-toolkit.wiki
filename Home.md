@@ -1,3 +1,7 @@
+<--
+skip: true
+-->
+
 The TAO Theme Toolkit helps you to change the look and feel of either your items or the platform itself.
 
 - [PHP Setup](PHP-Setup)
