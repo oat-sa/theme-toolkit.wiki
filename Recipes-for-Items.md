@@ -1,6 +1,6 @@
 > A collection of re-usable code snippets grouped into several sections. Most of them have been created for real projects and they may feature colors, borders and such that are not applicable for your current project - copy and paste probably won't be good enough. If you are writing new code that could be interesting for this collection feel free to copy it in here. Consider to add screen shots where appropriate but make sure they don't exceed 900px in width.
  
-All examples refer to [the code examples](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/per-item-recipes).
+[Code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/per-item-recipes).
 
 ## Code block modifications
 
