@@ -47,9 +47,9 @@ Copy the two class templates from the directory `code` to `/__myExtensionId__/in
 	}
 ```
 
-## Advanced setup
+## Advanced setup 
 
-The `ItemThemeInstaller` class has a number of options that you can also use, both in the installer or updater
+This part concerns items only. The `ItemThemeInstaller` class comes with a number of functions to handle item themes.
 
 Item themes are usually stored in /__myExtensionId__/views/css/themes/items/name-of-the-theme. For the usage of this class it's assumed that you are using this very setup. For all other setups please use ThemeRegistry directly.
 
