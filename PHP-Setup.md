@@ -3,6 +3,10 @@ tags:
     - "Theme Toolkit: Setup"
 -->
 
+> The PHP side of the Theme Toolkit setup
+
+## Basics
+
 To use your own style sheets you will need a TAO extension. [This article](https://hub.taocloud.org/articles/tag/how-to-make-a-new-extension-3-0-v2) explains how to create one - or if you have one for other reasons, you can use that one too. 
 
 Download the toolkit and place the `scss` code in the `view` directory of your extension. Your file structure should now look like this:
@@ -43,6 +47,73 @@ Copy the two class templates from the directory `code` to `/<my-extension>/insta
 	}
 ```
 
-Refer to `taoQtiItem/model/themes/ItemThemeInstaller.php` in your TAO installation for a more detailed set of code examples.
+## Advanced setup
 
+The `ItemThemeInstaller` class has a number of options that you can also use, both in the installer or updater
+
+Item themes are usually stored in /extensionName/views/css/themes/items/name-of-the-theme. For the usage of this class it's assumed that you are using this very setup. For all other setups please use ThemeRegistry directly.
+
+Let's say you start with a regular setup and 'tao' as the default theme. You want to remove 'tao'
+and install two of your own themes. The registry should eventually look like this.
+ 
+```php
+	'available' => [
+	      [
+	          'id' => 'taoFooDefault',
+	          'name' => 'TAO',
+	          'path' => '/taoFoo/views/css/themes/items/default/theme.css'
+	      ],
+	      [
+	          'id' => 'taoFooOther',
+	          'name' => 'The other one',
+	          'path' => '/taoFoo/views/css/themes/items/other/theme.css'
+	      ]
+	 ],
+	 'default' => 'taoFooOther' // note the prefix
+```
+ 
+The code for installs and updates is - apart from the themes - identical. All theme ids will be prefixed with your extension id to avoid collisions. If you add the extension prefix yourself it won't be doubled. The 'tao' theme is never prefixed.
+ 
+```php
+	$themes = [
+	     'default' => 'The default theme', // equivalent to 'taoFooDefault' => 'The default theme'
+	     'other' => 'The other one'
+	];
+ 
+	$itemThemeInstaller = new ItemThemeInstaller('taoFoo'); // 'taoFoo' is the id of your extension
+	$itemThemeInstaller->add($themes);
+```
+
+Now you need to set a default theme, again there will be no prefix duplication
+ 
+```php
+	$itemThemeInstaller->setDefault('default');
+```
+
+Eventually you may want to remove the 'tao' theme. Note that `ItemThemeInstaller::remove()` also accepts an array of ids as argument.
+
+```php
+	$itemThemeInstaller->remove('tao');
+	// with array
+	$itemThemeInstaller->remove(['tao', 'foo', 'bar']);
+```
+
+What, if the label - the name under which the theme appears in the preview or during delivery - needs to be changed?
+
+```php
+	$themes = [
+	     'default' => 'The new label'
+	];
+	$itemThemeInstaller->update($themes);
+```
+
+Finally you can also restore the defaults. This affects the current item extension only, themes from other extensions stay registered. 'tao' however will be re-installed and set as default.
+
+```php
+	$itemThemeInstaller->reset();
+```
+ 
+During development you often have situations where you want to run the installer/updater multiple times. You can do this for all methods without risking errors.
+ 
+## Finalize setup
 If this is an update rather than a new installation run `php tao/scripts/taoUpdate.php` to register your themes.
