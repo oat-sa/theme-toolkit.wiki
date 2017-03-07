@@ -26,11 +26,11 @@ Download the toolkit and place the `scss` code in the `view` directory of your e
 In the `install/php` section of your extension manifest register the `SetItemThemes` and/or the `SetPlatformTheme` classes, depending on which part of the styles you wish to modify. 
 
 ```php
-	\oat\<my-extension>\scripts\install\SetItemThemes::class,
-	\oat\<my-extension>\scripts\install\SetPlatformTheme::class, 
+	\oat\__myExtensionId__\scripts\install\SetItemThemes::class,
+	\oat\__myExtensionId__\scripts\install\SetPlatformTheme::class, 
 ``` 
 
-Copy the two class templates from the directory `code` to `/<my-extension>/install` and configure them. If TAO is already installed you will need to increase the version of `manifest.php` and register the new styles in '/scripts/update/Updater.php'. Provided you don't unregister or rename any theme the code for the updater is as follows:
+Copy the two class templates from the directory `code` to `/__myExtensionId__/install` and configure them. If TAO is already installed you will need to increase the version of `manifest.php` and register the new styles in '/scripts/update/Updater.php'. Provided you don't unregister or rename any theme the code for the updater is as follows:
 
 ```php
 	if ($this->isVersion('x.x.x')) {
@@ -51,7 +51,7 @@ Copy the two class templates from the directory `code` to `/<my-extension>/insta
 
 The `ItemThemeInstaller` class has a number of options that you can also use, both in the installer or updater
 
-Item themes are usually stored in /extensionName/views/css/themes/items/name-of-the-theme. For the usage of this class it's assumed that you are using this very setup. For all other setups please use ThemeRegistry directly.
+Item themes are usually stored in /__myExtensionId__/views/css/themes/items/name-of-the-theme. For the usage of this class it's assumed that you are using this very setup. For all other setups please use ThemeRegistry directly.
 
 Let's say you start with a regular setup and 'tao' as the default theme. You want to remove 'tao'
 and install two of your own themes. The registry should eventually look like this.
