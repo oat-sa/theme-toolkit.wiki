@@ -3,11 +3,19 @@ tags:
     - "Theme Toolkit: Setup"
 -->
 
-Themes are compiled with `node.js` so make sure it is installed on your sytem. 
+> Theme style sheets are compiled with `node.js`.
 
-From the project root, run `npm install`.
+## Setup
 
-Create a copy of profiles.json.dist and rename it profiles.json. Customise the content according to your local environment. Each profile is composed by a source path (for *.scss files) and an destination path (for *.css files). The final profile should look about like this:
+### Installation
+Make sure `node.js` is installed on your sytem. Install the required files for the toolkit on the command line.
+
+```
+    npm install
+```
+
+### Profiles
+The tool kit grunt task uses profiles. This allows to configure the grunt command line for several projcts in one file. Create a copy of `profiles.json.dist` and rename it `profiles.json`. Customise the content according to your local environment. Each profile is composed by a source path (for *.scss files) and an destination path (for *.css files). The final profile should look about like this:
 
 ```json
     {
