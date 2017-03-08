@@ -1,6 +1,6 @@
 <!--
 tags:
-    - "Theme Toolkit: Setup"
+    - "Theme Toolkit: Working with Grunt"
 -->
 
 > Theme style sheets are compiled with `node.js`.
