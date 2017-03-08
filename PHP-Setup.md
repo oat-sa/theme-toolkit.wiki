@@ -3,7 +3,9 @@ tags:
     - "Theme Toolkit: Setup"
 -->
 
-> The PHP side of the Theme Toolkit setup, [code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/extension%20code%20snippets)
+> The PHP side of the Theme Toolkit setup
+
+[All code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/extension%20code%20snippets)
 
 ## Basics
 
