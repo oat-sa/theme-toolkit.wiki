@@ -1,9 +1,9 @@
 <!--
 tags:
-    - "Theme Toolkit: Setup"
+    - "Theme Toolkit: TAO Extension"
 -->
 
-> The PHP side of the Theme Toolkit setup
+> How to edit your extension to work with custom themes
 
 [All code examples are here](https://github.com/oat-sa/theme-toolkit/tree/master/code-examples/extension%20code%20snippets)
 
