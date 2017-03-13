@@ -1,5 +1,4 @@
 <!--
-parent: "Theme Toolkit"
 tags:
     - "Theme Toolkit: Item Structure"
 -->
