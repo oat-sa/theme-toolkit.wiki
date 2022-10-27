@@ -9,7 +9,7 @@ tags:
 ## Setup
 
 ### Installation
-Make sure `node.js` is installed on your sytem. Install the required files for the toolkit on the command line.
+Make sure `node.js` is installed on your system. Install the required files for the toolkit on the command line.
 
 ```
     npm install
@@ -40,17 +40,33 @@ The tool kit grunt task uses profiles. This allows to configure the grunt comman
 ### Compile
 
 ```sh
-	grunt compile -p=profileId
+    npm run compile -profile=profileId
 ```
 
 ### Auto-compile
 
 ```sh
-	grunt dev -p=profileId
+    npm run dev -profile=profileId
 ```
 
 ### Options for the tasks
-- `-p` profile to use, as defined in profiles.json
+- `-profile` profile to use, as defined in profiles.json
+
+## Internal commands
+
+The toolkit uses [Grunt](https://gruntjs.com/) internally for processing the tasks.
+
+You can also use the commands through `npx`
+
+```sh
+    npx grunt compile -profile=profileId
+```
+
+or
+
+```sh
+    npx grunt dev -profile=profileId
+```
 
 ## Grunt built-in options
 [See options in the Grunt documentation](http://gruntjs.com/using-the-cli)
